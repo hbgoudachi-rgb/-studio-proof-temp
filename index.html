@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Studio Proof Test</title>
+<meta name="description" content="A temporary one-page proof test with a preview-only contact form.">
+<style>
+  :root { color-scheme: light dark; --paper:#e8eef2; --ink:#12263a; --field:#fff; --mark:#b4236a; }
+  @media (prefers-color-scheme: dark) {
+    :root { --paper:#12202e; --ink:#e8eef2; --field:#1b2d40; --mark:#ff8fc0; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink); font:1.0625rem/1.6 system-ui, sans-serif; }
+  main { max-width:62rem; margin:auto; padding:clamp(1.5rem,7vw,5rem) 1.25rem; display:grid; gap:2.5rem; }
+  h1 { font:700 clamp(2.75rem,11vw,5.5rem)/.95 Georgia, serif; margin:0 0 1.5rem; }
+  p { max-width:34ch; margin:0; }
+  form { border:2px dashed var(--mark); padding:1.5rem; display:grid; gap:.5rem; }
+  input, textarea { font:inherit; width:100%; padding:.7rem; color:inherit; background:var(--field); border:1px solid var(--ink); margin-bottom:.75rem; }
+  textarea { resize:vertical; }
+  :focus-visible { outline:3px solid var(--mark); outline-offset:2px; }
+  button { font:inherit; padding:.75rem; border:1px solid currentColor; background:transparent; color:inherit; opacity:.6; cursor:not-allowed; }
+  @media (min-width:48rem) { main { grid-template-columns:1fr 1fr; align-items:start; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Studio Proof Test</h1>
+    <p>This temporary page checks that a simple layout works on small and large screens.</p>
+  </header>
+  <form aria-label="Contact form preview" onsubmit="return false">
+    <label for="name">Name</label>
+    <input id="name" type="text" autocomplete="off">
+    <label for="message">Message</label>
+    <textarea id="message" rows="5" autocomplete="off"></textarea>
+    <button type="button" disabled aria-describedby="note">Send message</button>
+    <small id="note">Preview only. Nothing is sent or stored.</small>
+  </form>
+</main>
+</body>
+</html>
